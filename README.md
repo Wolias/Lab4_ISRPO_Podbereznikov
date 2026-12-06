@@ -53,7 +53,9 @@
 
 ### Картинка
 
-[![browser](repo/browser_podbereznikov.PNG)](repo/browser_Подберезников.png)
+### Картинка
+
+![browser](repo/browser_podbereznikov.PNG)
 
 ### Код
 <pre> ```
@@ -67,10 +69,12 @@ Block:
 Ссылка на репозиторий https://github.com/Wolias/Lab4_ISRPO_Podbereznikov.git
 
 Скриншоты
-![backend](repo/backend_Podbereznikov.png)
-![terminal](repo/terminal_Подберезников.png)
-![git](repo/git_Подберезников.png)
-![browser](repo/browser_podbereznikov.png)
+## Скриншоты
+
+![backend](repo/backend_Podbereznikov.PNG)
+![browser](repo/browser_podbereznikov.PNG)
+![git](repo/git_Подберезников.PNG)
+![terminal](repo/terminal_podbereznikov.PNG)
 
 Заключение
 В ходе работы были освоены навыки работы с Git, Markdown,
