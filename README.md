@@ -20,7 +20,7 @@
 - [Заключение](#заключение)
 
 ## Структура проекта
-Lab4_ISRPO_Podbereznikov/
+<pre>```Lab4_ISRPO_Podbereznikov/
 ├── client/
 │ ├── about.html
 │ └── index.html
@@ -38,7 +38,7 @@ Lab4_ISRPO_Podbereznikov/
 ├── terminal_practice/
 │ ├── data/
 │ └── logs/
-└── README.md
+└── README.md ``` </pre>
 ## Примеры Markdown
 
 ### Заголовок
@@ -53,12 +53,12 @@ Lab4_ISRPO_Podbereznikov/
 
 ### Картинка
 
-![browser](repo/browser_podbereznikov.png)
+[![browser](repo/browser_podbereznikov.PNG)](repo/browser_Подберезников.png)
 
 ### Код
-
+<pre> ```
 ```bash
-git status
+git status``` </pre>
 
 Пример LaTeX
 Inline: E = mc^2
